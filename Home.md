@@ -1,4 +1,4 @@
-### Welcome to the tinkerfux wiki!
+### Welcome to the foo wiki!
 
 Elektronik und Frickel Foo
 
